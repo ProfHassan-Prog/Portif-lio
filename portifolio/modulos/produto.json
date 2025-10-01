@@ -1,0 +1,26 @@
+[
+  {
+    "id": "furadeira-makita",
+    "nome": "Furadeira Makita 18V",
+    "descricao": "Furadeira/parafusadeira a bateria.",
+    "preco": 1800.00,
+    "imagem": "https://via.placeholder.com/120x90?text=Makita",
+    "estoque": 8
+  },
+  {
+    "id": "serra-circular",
+    "nome": "Serra Circular 1400W",
+    "descricao": "Corte preciso em madeira.",
+    "preco": 650.00,
+    "imagem": "https://via.placeholder.com/120x90?text=Serra",
+    "estoque": 12
+  },
+  {
+    "id": "lixadeira-orbital",
+    "nome": "Lixadeira Orbital",
+    "descricao": "Acabamento fino.",
+    "preco": 280.00,
+    "imagem": "https://via.placeholder.com/120x90?text=Lixa",
+    "estoque": 20
+  }
+]
